@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: spring-boot-app
-          image: your-dockerhub-username/spring-boot-app:latest
+          image: anjaligundavaram/java-spring-boot:application
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
